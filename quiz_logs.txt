@@ -1,0 +1,84 @@
+Player: Abdul Manan
+Date & Time: 10-12-2025 04:48:24
+Correct Answers: 9
+Wrong Answers: 1
+Total Score: 113
+=============================
+Player: Rana
+Date & Time: 10-12-2025 04:51:41
+Correct Answers: 7
+Wrong Answers: 3
+Total Score: 69
+=============================
+Player: Messi
+Date & Time: 10-12-2025 05:00:25
+Correct Answers: 8
+Wrong Answers: 2
+Total Score: 90
+=============================
+Player: Abdullah
+Date & Time: 10-12-2025 05:06:23
+Correct Answers: 6
+Wrong Answers: 4
+Total Score: 57
+=============================
+Player: Max
+Date & Time: 10-12-2025 05:08:41
+Correct Answers: 6
+Wrong Answers: 4
+Total Score: 52
+=============================
+Player: Soni
+Date & Time: 12-12-2025 23:20:36
+Correct Answers: 9
+Wrong Answers: 1
+Total Score: 108
+=============================
+Player: Saleha
+Date & Time: 12-12-2025 23:23:31
+Correct Answers: 5
+Wrong Answers: 5
+Total Score: 38
+=============================
+Player: bb
+Date & Time: 19-12-2025 01:51:16
+Correct Answers: 2
+Wrong Answers: 8
+Total Score: 1
+=============================
+Player: 148748522
+Date & Time: 19-12-2025 01:53:08
+Correct Answers: 2
+Wrong Answers: 8
+Total Score: 4
+=============================
+Player: 11
+Date & Time: 19-12-2025 01:58:25
+Correct Answers: 1
+Wrong Answers: 9
+Total Score: -12
+=============================
+Player: Muaz
+Date & Time: 19-12-2025 01:59:37
+Correct Answers: 7
+Wrong Answers: 3
+Total Score: 84
+=============================
+Player: Shehri
+Date & Time: 24-12-2025 03:48:48
+Correct Answers: 6
+Wrong Answers: 4
+Total Score: 72
+=============================
+Player: Saad
+Date & Time: 24-12-2025 03:51:34
+Correct Answers: 3
+Wrong Answers: 7
+Total Score: 9
+=============================
+Player: Rooney
+Date & Time: 08-01-2026 22:13:26
+Correct Answers: 3
+Wrong Answers: 7
+Total Score: 10
+=============================

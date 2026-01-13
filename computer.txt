@@ -1,0 +1,270 @@
+What does CPU stand for?
+1. Central Processing Unit 
+2. Computer Processing Unit 
+3. Central Performance Unit 
+4. Control Processing Unit
+1. Central Processing Unit 
+Which device is used to input text into acomputer? 
+1. Monitor 
+2. Keyboard 
+3. Printer 
+4. Speaker 
+2. Keyboard Which
+one is an output device? 
+1. Mouse 
+2. Scanner 
+3. Printer 
+4. Keyboard 
+3.Printer 
+What is the full form of RAM? 
+1. Random Access Memory 
+2. Read Access Memory 
+3. Rapid Access Memory 
+4. Run Access Memory 
+1. Random Access Memory 
+Which key is used to delete a character to the left of the cursor? 
+1. Delete 
+2. Enter 
+3. Backspace 
+4. Tab 
+3. Backspace 
+Which device stores data permanently? 
+1. RAM 
+2. ROM 
+3. CPU 
+4. Cache 
+2. ROM 
+What is the brain of the computer? 
+1. Monitor 
+2. Keyboard 
+3. CPU 
+4. Mouse 
+3. CPU
+Which software is used to type documents? 
+1. MS Word 
+2. MS Excel 
+3. MS PowerPoint 
+4. Paint 
+1. MS Word 
+What does WWW stand for? 
+1. World Wide Web 
+2. World Web Wide 
+3. Web World Wide 
+4. Wide World Web 
+1. World Wide Web
+Which unit is used to measure computer speed? 
+1. Hertz 
+2. Watt 
+3.Volt 
+4. Ampere 
+1. Hertz 
+Which one is an operating system? 
+1. Microsoft Word 
+2. Windows 
+3. Google 
+4. Intel 
+2. Windows 
+What is used to move the cursor on the screen? 
+1. Keyboard 
+2. Mouse 
+3. Printer 
+4. Scanner 
+2.Mouse 
+Which key is used to start a new line? 
+1. Shift 
+2. Enter 
+3. Ctrl
+4. Alt 
+2. Enter
+What is the full form of USB? 
+1. Universal Serial Bus 
+2.United Serial Bus 
+3. Uniform Serial Bus 
+4. Universal Storage Bus 
+1.Universal Serial Bus 
+Which device is used to print documents? 
+1. Scanner
+2. Monitor 
+3. Printer 
+4. Speaker 
+3. Printer
+What type of memory is cache?
+1. Primary
+2. Secondary
+3. Virtual
+4. External
+1. Primary
+Which software is used to create presentations?
+1. MS Word
+2. MS Excel
+3. MS PowerPoint
+4. Paint
+3. MS PowerPoint
+What does URL stand for?
+1. Uniform Resource Locator
+2. Universal Resource Link
+3. Uniform Research Locator
+4. Universal Research Link
+1. Uniform Resource Locator
+Which device is used to connect multiple computers in a network?
+1. Switch
+2. Scanner
+3. Keyboard
+4. Printer
+1. Switch
+What is the full form of HDD?
+1. High Data Disk
+2. Hard Disk Drive
+3. High Density Disk
+4. Hard Drive Device
+2. Hard Disk Drive
+Which key combination is used to undo the last action?
+1. Ctrl + Y
+2. Ctrl + Z
+3. Ctrl + U
+4. Ctrl + A
+2. Ctrl + Z
+What does ISP stand for?
+1. Internet Service Provider
+2. Internal System Program
+3. Internet System Protocol
+4. International System Provider
+1. Internet Service Provider
+Which memory is erased when the computer is turned off?
+1. ROM
+2. Hard Disk
+3. RAM
+4. Flash
+3. RAM
+Which of the following is an input device?
+1. Monitor
+2. Printer
+3. Scanner
+4. Speaker
+3. Scanner
+What does PDF stand for?
+1. Portable Document File
+2. Program Data Format
+3. Portable Data File
+4. Portable Document Format
+4. Portable Document Format
+Which software is used for web browsing?
+1. MS Word
+2. Google Chrome
+3. Windows
+4. Notepad
+2. Google Chrome
+What is the brain of the motherboard?
+1. RAM
+2. ROM
+3. CPU
+4. Hard Disk
+3. CPU
+Which memory stores the startup instructions?
+1. RAM
+2. ROM
+3. Cache
+4. Register
+2. ROM
+What does LAN stand for?
+1. Large Area Network
+2. Long Area Network
+3. Local Area Network
+4. Light Area Network
+3. Local Area Network
+Which type of software is MS Excel?
+1. System software
+2. Utility software
+3. Application software
+4. Programming software
+3. Application software
+What is the full form of SMTP?
+1. Simple Mail Transfer Protocol
+2. System Mail Transfer Protocol
+3. Simple Message Transfer Program
+4. Secure Mail Transfer Protocol
+1. Simple Mail Transfer Protocol
+Which memory is directly accessible by the CPU?
+1. ROM
+2. Cache
+3. Hard Disk
+4. USB
+2. Cache
+What does IP address uniquely identify?
+1. A website
+2. A computer on a network
+3. A software
+4. A user account
+2. A computer on a network
+Which protocol is used for secure web browsing?
+1. HTTP
+2. FTP
+3. HTTPS
+4. SMTP
+3. HTTPS
+What is the default port number of HTTP?
+1. 21
+2. 23
+3. 80
+4. 110
+3. 80
+Which part of CPU performs calculations?
+1. CU
+2. ALU
+3. Register
+4. Cache
+2. ALU
+What type of software is Linux?
+1. Application software
+2. System software
+3. Utility software
+4. Programming software
+2. System software
+What does DNS translate?
+1. IP to Domain Name
+2. Domain Name to IP
+3. File to Internet
+4. Network to Server
+2. Domain Name to IP
+Which scheduling algorithm gives equal time to all processes?
+1. FCFS
+2. Priority Scheduling
+3. Round Robin
+4. Shortest Job First
+3. Round Robin
+Which memory is fastest in a computer system?
+1. RAM
+2. ROM
+3. Cache
+4. Hard Disk
+3. Cache
+What does SQL stand for?
+1. Structured Query Language
+2. Sequential Query Language
+3. System Query Language
+4. Simple Query Language
+1. Structured Query Language
+Which device is used to route data between networks?
+1. Switch
+2. Hub
+3. Router
+4. Repeater
+3. Router
+What does FAT stand for in file system?
+1. File Access Table
+2. File Allocation Table
+3. Fast Access Table
+4. Fixed Allocation Table
+2. File Allocation Table
+Which type of attack steals user credentials?
+1. Phishing
+2. Virus
+3. Worm
+4. Trojan
+1. Phishing
+Which component is responsible for process management in OS?
+1. Kernel
+2. Shell
+3. Device Driver
+4. Compiler
+1. Kernel
