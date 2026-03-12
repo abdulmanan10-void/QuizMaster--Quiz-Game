@@ -82,3 +82,15 @@ Correct Answers: 3
 Wrong Answers: 7
 Total Score: 10
 =============================
+Player: Manan
+Date & Time: 11-02-2026 00:53:01
+Correct Answers: 6
+Wrong Answers: 4
+Total Score: 52
+=============================
+Player: Manan
+Date & Time: 11-02-2026 00:58:04
+Correct Answers: 5
+Wrong Answers: 5
+Total Score: 45
+=============================
